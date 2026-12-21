@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "选对版 · PickRelease",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "在 GitHub 项目页点击图标，按设备筛选可下载的发布文件。Find release files for your device.",
   "host_permissions": ["https://github.com/*", "https://api.github.com/*"],
   "background": {"service_worker": "worker.js"},

@@ -1,5 +1,8 @@
 # 选对版 · PickRelease
 
+> [权利与来源](RIGHTS.md) · [下载最新版](https://github.com/xytlx/PickRelease/releases/latest)　
+
+
 把 GitHub 链接粘贴进来，看哪个文件适合你的电脑。支持中文和英文界面。MIT 开源。
 
 [English](docs/English.md) · [扩展安装说明](docs/扩展安装.md) · [测试与依据](docs/验证.md) · [许可证](LICENSE)
