@@ -1,0 +1,104 @@
+[
+  {
+    "repo": "localsend/localsend",
+    "tag": "v1.19.1",
+    "names": [
+      "LocalSend-1.19.1-android-arm32v7.apk",
+      "LocalSend-1.19.1-android-arm64v8.apk",
+      "LocalSend-1.19.1-android-google-play.apk",
+      "LocalSend-1.19.1-android-x64.apk",
+      "LocalSend-1.19.1-linux-arm-64.deb",
+      "LocalSend-1.19.1-linux-arm-64.tar.gz",
+      "LocalSend-1.19.1-linux-x86-64.AppImage",
+      "LocalSend-1.19.1-linux-x86-64.AppImage.zsync",
+      "LocalSend-1.19.1-linux-x86-64.deb",
+      "LocalSend-1.19.1-linux-x86-64.rpm",
+      "LocalSend-1.19.1-linux-x86-64.tar.gz",
+      "LocalSend-1.19.1-windows-arm-64.zip",
+      "LocalSend-1.19.1-windows-x86-64.exe",
+      "LocalSend-1.19.1-windows-x86-64.zip",
+      "LocalSend-1.19.1.dmg",
+      "LocalSend-CLI-1.19.1-linux-arm-64-musl.tar.gz",
+      "LocalSend-CLI-1.19.1-linux-arm-64.tar.gz",
+      "LocalSend-CLI-1.19.1-linux-x86-64-musl.tar.gz",
+      "LocalSend-CLI-1.19.1-linux-x86-64.tar.gz",
+      "LocalSend-CLI-1.19.1-macos-arm-64.tar.gz",
+      "LocalSend-CLI-1.19.1-macos-x86-64.tar.gz",
+      "LocalSend-CLI-1.19.1-windows-arm-64.exe",
+      "LocalSend-CLI-1.19.1-windows-x86-64.exe"
+    ]
+  },
+  {
+    "repo": "notepad-plus-plus/notepad-plus-plus",
+    "tag": "v8.9.9.1",
+    "names": [
+      "npp.8.9.9.1.checksums.sha256",
+      "npp.8.9.9.1.checksums.sha256.sig",
+      "npp.8.9.9.1.Installer.arm64.exe",
+      "npp.8.9.9.1.Installer.arm64.exe.sig",
+      "npp.8.9.9.1.Installer.exe",
+      "npp.8.9.9.1.Installer.exe.sig",
+      "npp.8.9.9.1.Installer.x64.exe",
+      "npp.8.9.9.1.Installer.x64.exe.sig",
+      "npp.8.9.9.1.Installer.x64.msi",
+      "npp.8.9.9.1.Installer.x64.msi.sig",
+      "npp.8.9.9.1.portable.7z",
+      "npp.8.9.9.1.portable.7z.sig",
+      "npp.8.9.9.1.portable.arm64.7z",
+      "npp.8.9.9.1.portable.arm64.7z.sig",
+      "npp.8.9.9.1.portable.arm64.zip",
+      "npp.8.9.9.1.portable.arm64.zip.sig",
+      "npp.8.9.9.1.portable.minimalist.7z",
+      "npp.8.9.9.1.portable.minimalist.7z.sig",
+      "npp.8.9.9.1.portable.minimalist.arm64.7z",
+      "npp.8.9.9.1.portable.minimalist.arm64.7z.sig",
+      "npp.8.9.9.1.portable.minimalist.x64.7z",
+      "npp.8.9.9.1.portable.minimalist.x64.7z.sig",
+      "npp.8.9.9.1.portable.x64.7z",
+      "npp.8.9.9.1.portable.x64.7z.sig",
+      "npp.8.9.9.1.portable.x64.zip",
+      "npp.8.9.9.1.portable.x64.zip.sig",
+      "npp.8.9.9.1.portable.zip",
+      "npp.8.9.9.1.portable.zip.sig"
+    ]
+  },
+  {
+    "repo": "microsoft/PowerToys",
+    "tag": "v0.102.3290",
+    "names": [
+      "GroupPolicyObjectFiles-0.102.3290.0.zip",
+      "PowerToysSetup-0.102.3290.0-arm64.exe",
+      "PowerToysSetup-0.102.3290.0-x64.exe",
+      "PowerToysUserSetup-0.102.3290.0-arm64.exe",
+      "PowerToysUserSetup-0.102.3290.0-x64.exe",
+      "symbols-arm64.zip",
+      "symbols-x64.zip"
+    ]
+  },
+  {
+    "repo": "ShareX/ShareX",
+    "tag": "v22.5.0",
+    "names": [
+      "ShareX-22.5.0-portable-x64.zip",
+      "ShareX-22.5.0-setup-x64.exe"
+    ]
+  },
+  {
+    "repo": "obsproject/obs-studio",
+    "tag": "33.0.3",
+    "names": [
+      "OBS-Studio-33.0.3-macOS-Apple-dSYMs.tar.xz",
+      "OBS-Studio-33.0.3-macOS-Apple.dmg",
+      "OBS-Studio-33.0.3-macOS-Intel-dSYMs.tar.xz",
+      "OBS-Studio-33.0.3-macOS-Intel.dmg",
+      "OBS-Studio-33.0.3-Sources.tar.gz",
+      "OBS-Studio-33.0.3-Ubuntu-26.04-x86_64-dbsym.ddeb",
+      "OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb",
+      "OBS-Studio-33.0.3-Windows-arm64-PDBs.zip",
+      "OBS-Studio-33.0.3-Windows-arm64.zip",
+      "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+      "OBS-Studio-33.0.3-Windows-x64-PDBs.zip",
+      "OBS-Studio-33.0.3-Windows-x64.zip"
+    ]
+  }
+]

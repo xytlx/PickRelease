@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>选对版 · GitHub 下载助手</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="i-url" viewBox="0 0 24 24"><path d="m9 15 6-6m-5 0 4-4a4 4 0 1 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M13 5h6v6M9 15 19 5M9 5H5v14h14v-4"/></symbol>
+  <symbol id="i-device" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8m-4 0v-4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.5M4 12h.5M4 18h.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8-8-2Zm8 2 10-10"/></symbol>
+  <symbol id="i-write" viewBox="0 0 24 24"><path d="m4 15-1 6 6-1L21 8l-5-5ZM13 6l5 5M13 21h8"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18m-10 0v2h2v-2"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><path d="M4 8V4h4m8 0h4v4M4 16v4h4m8 0h4v-4"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 10 7-3v10l-7-3"/></symbol>
+</svg>
+<header><div class="wrap top">
+  <div class="brand"><svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#354ae4"/><path d="M10 20l9 9 14-17M19 9v18" stroke="white" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 34h20" stroke="#ffda70" stroke-width="3.4" stroke-linecap="round"/></svg>选对版<span>PickRelease</span></div>
+  <div class="row"><button id="lang" class="text" lang="en">English</button><button id="help" class="light" data-en="How to use">使用帮助</button></div>
+</div></header>
+<main class="wrap">
+<section class="intro">
+  <div>
+    <div class="eyebrow" data-en="GitHub download assistant">GitHub 下载助手</div>
+    <h1 data-en="Which file should I download?">这么多文件，<span>该下哪个？</span></h1>
+    <p data-en="Paste a public GitHub link. We'll check which file fits your device.">粘贴 GitHub 项目链接，帮你找出适合这台设备的版本。</p>
+  </div>
+  <svg class="art" viewBox="0 0 342 180" aria-hidden="true">
+    <g stroke-width="2.5" stroke-linejoin="round">
+      <path d="M23 134q-14-18 17-39t45 6-18 33C22 131 79 27 139 54" fill="none" stroke="#96a2e7" stroke-dasharray="5 7" stroke-linecap="round"/>
+      <g transform="rotate(-12 154 104)">
+        <path d="M100 121V46h67l30 30v50Z" fill="#d8e1ff" stroke="#7689db"/>
+        <path d="M167 46v30h30" fill="#f9fbff" stroke="#7689db"/>
+      </g>
+      <g transform="rotate(10 220 75)">
+        <path fill="#fff" stroke="#3249cf" d="M159 140V17h79l31 31v92Z"/>
+        <path fill="#d9e1ff" stroke="#3249cf" d="M238 17v31h31"/>
+        <path stroke="#abc0ff" stroke-linecap="round" d="M179 40h24m-24 10h17"/>
+        <path stroke="#354ae4" fill="none" stroke-linecap="round" stroke-width="9" d="M211 56v39m-16-16 16 16 16-16"/>
+      </g>
+      <path d="M105 108h58l14 15h42l14-15h55l-16 54H91Z" fill="#7991ff" stroke="#2d42c2"/>
+      <path d="M91 162v-40h55l14 15h42l14-15h56v40Z" fill="#435bea" stroke="#2d42c2"/>
+      <path d="M272 122l16-14v38l-16 16Z" fill="#223ab9" stroke="#2d42c2"/>
+      <circle cx="269" cy="131" r="26" fill="#ffda70" stroke="#f4bf4c"/>
+      <path d="m258 130 8 8 15-16" stroke="#2b3b80" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M96 12v22M85 23h22m190 42v14m-7-7h14" stroke="#ebb238" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </svg>
+</section>
+<section class="box" id="entry">
+  <div class="apart">
+    <label for="repo" data-en="GitHub project link">GitHub 项目链接</label>
+    <button class="text" id="useList" aria-expanded="false" aria-controls="manual"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span data-en="Paste a file list">粘贴文件列表</span></button>
+  </div>
+  <form id="query">
+    <div class="field"><svg class="icon" aria-hidden="true"><use href="#i-url"/></svg>
+      <input type="text" inputmode="url" id="repo" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="例如 https://github.com/localsend/localsend" aria-describedby="message">
+      <button class="text" type="button" id="paste" data-en="Paste">粘贴</button>
+    </div>
+    <button class="primary" id="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span id="actionText" data-en="Find my download">帮我选版本</span></button>
+  </form>
+  <div class="apart config">
+    <div class="row">
+      <svg class="icon" aria-hidden="true"><use href="#i-device"/></svg>
+      <span id="machine"></span><button class="text" id="edit" aria-controls="settings" aria-expanded="false" data-en="Change">更改</button>
+    </div>
+    <label class="switch" id="prefWrap"><input type="checkbox" id="portable"><span data-en="Portable or archive only">只看免安装版或压缩包</span></label>
+  </div>
+  <div id="settings" hidden>
+    <div class="controls">
+      <label><span data-en="System">设备系统</span><select id="os"></select></label>
+      <label><span data-en="Processor">处理器类型</span><select id="cpu"></select></label>
+      <label id="distroWrap"><span data-en="Package format">安装包格式</span><select id="distro"></select></label>
+      <button id="detect" class="light" data-en="Detect again">重新识别本机</button>
+    </div>
+    <p id="cpuHelp"></p>
+  </div>
+  <div id="message" role="status" aria-live="polite" hidden></div>
+  <div id="manual" hidden>
+    <label for="list" data-en="Copy the file names or download links from one release">复制同一版本的文件名或下载链接</label>
+    <p data-en="On the GitHub release page, expand Assets. Select and copy the file list, then paste it below. Plain names can be matched without internet access.">在 GitHub 发布页展开 Assets（下载文件），选中下面的文件列表，复制后粘贴到这里。只有文件名也可以离线筛选。</p>
+    <textarea id="list" rows="4" dir="ltr" placeholder="每行一个文件名，或直接粘贴复制的列表"></textarea>
+    <div class="row"><button class="primary" id="analyze" data-en="Match these files">筛选这些文件</button><button class="text" id="cancelList" data-en="Close">收起</button></div>
+  </div>
+</section>
+<section id="out" aria-labelledby="outTitle" hidden>
+  <h2 id="outTitle" class="sr" tabindex="-1" data-en="Download suggestions">筛选结果</h2>
+  <div id="result"></div>
+</section>
+<section id="examples">
+  <div class="apart heading"><h2 data-en="Try a real example">没有链接？先试试</h2><span class="muted" data-en="Saved release lists · Works offline">真实版本示例 · 无需联网</span></div>
+  <div id="samples"></div>
+</section>
+<section class="faq" id="faq">
+  <details id="guide">
+    <summary data-en="Where can I find a link?">到哪里复制项目链接？</summary>
+    <p data-en="Open the GitHub project in your browser. Copy its address, paste it above and select Find my download. A project home page looks up the latest regular release. A release tag keeps the version you selected.">打开软件在 GitHub 上的项目主页，复制浏览器地址栏里的链接，粘贴到上方，点击“帮我选版本”。项目主页默认查找最新正式版，具体版本页会保留你选择的版本。</p>
+    <p data-en="You can also enter owner/project. If GitHub is unavailable, paste the names or links from one Assets list. The examples use saved listings, not live versions.">也可以输入“作者名/项目名”。如果 GitHub 暂时无法连接，直接粘贴一个版本的下载文件列表即可。示例使用预先保存的清单，不代表最新版本。</p>
+  </details>
+  <details><summary data-en="What are x64, ARM64 and Source code?">x64、ARM64 和 Source code 有什么区别？</summary>
+    <p data-en="x64 and ARM64 are different processor families. Check your system settings using Change above. Source code is the project's programming files. A signature or checksum is not an installer.">x64 和 ARM64 是两类不同的处理器。点设备旁的“更改”可以查看确认方法。Source code 是给开发者看的源代码，签名、校验文件也不能用来安装软件。</p>
+  </details>
+  <details><summary data-en="What does this tool check?">推荐依据和隐私说明</summary>
+    <p data-en="We compare file names with the system and processor reported by your browser or chosen by you. Operating system versions, dependencies, publisher identities and actual file contents are not verified. Check the publisher and release notes before installing.">助手根据浏览器报告或你选择的设备信息，对照文件名进行判断。它无法确认系统版本要求、软件依赖、发布者身份及文件内容，请先核对项目来源和发布说明。</p>
+    <p data-en="Live lookups send the project and requested version to GitHub. The browser extension can also read GitHub release pages. No login, analytics or third-party mirrors. No download starts until you choose a file.">查询时会向 GitHub 发送项目名和指定版本。扩展版也可以读取 GitHub 公开发布页。无需登录，不接入统计服务或第三方镜像。只有你点击下载链接才会请求软件文件。</p>
+  </details>
+</section>
+</main>
+<footer class="wrap apart"><span>PickRelease &nbsp; 0.1.0 &nbsp; · &nbsp; MIT</span><span data-en="Independent open-source tool · Not affiliated with GitHub">独立开源工具 · 非 GitHub 官方产品</span></footer>
+<script src="main.js"></script>
+</body>
+</html>

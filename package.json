@@ -1,0 +1,14 @@
+{
+  "name": "pickrelease",
+  "private": true,
+  "description": "A local-first GitHub release picker for non-developers",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node scripts/build.mjs --check && node --test"
+  },
+  "engines": { "node": ">=20" }
+}

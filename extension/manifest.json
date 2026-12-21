@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "选对版 · PickRelease",
+  "version": "0.1.0",
+  "description": "在 GitHub 项目页点击图标，按设备筛选可下载的发布文件。Find release files for your device.",
+  "host_permissions": ["https://github.com/*", "https://api.github.com/*"],
+  "background": {"service_worker": "worker.js"},
+  "action": {"default_title": "帮我选 GitHub 下载文件"},
+  "icons": {"128": "icon.png"},
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com https://github.com; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+  }
+}
