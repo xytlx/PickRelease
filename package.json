@@ -1,8 +1,8 @@
 {
   "name": "pickrelease",
   "private": true,
-  "description": "A local-first GitHub release picker for non-developers",
-  "version": "0.1.1",
+  "description": "Choose a GitHub release download for your operating system and processor.",
+  "version": "0.2.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -10,5 +10,7 @@
     "test": "node --test",
     "check": "node scripts/build.mjs --check && node --test"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

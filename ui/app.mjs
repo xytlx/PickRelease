@@ -4,7 +4,20 @@ import { lookup } from '../src/network.mjs';
 // EXAMPLES is embedded at build time. No fetch is needed to try a saved release.
 const $=id=>document.getElementById(id);
 const extension=location.protocol==='chrome-extension:';
-let en=false, current=null, running=null, auto=true, detection=0, manualDevice={os:'',arch:''};
+const lxKey='PickRelease.language';
+function firstLanguage() {
+  try { return localStorage.getItem(lxKey)==='zh-CN'?'zh-CN':'en' } catch { return 'en' }
+}
+function rememberLanguage(code) {
+  try { localStorage.setItem(lxKey,code) } catch { /* Storage is optional, including for local files. */ }
+}
+function updateSwitch(english) {
+  document.documentElement.lang=english?'en':'zh-CN';
+  document.getElementById('en').setAttribute('aria-pressed',String(english));
+  document.getElementById('zh').setAttribute('aria-pressed',String(!english));
+  document.querySelector('.lx-languages').setAttribute('aria-label',english?'Language':'语言');
+}
+let en=firstLanguage()==='en', current=null, running=null, auto=true, detection=0, manualDevice={os:'',arch:''};
 let captured=null, problem='', problemProject=null;
 const T=(zh,english)=>en?english:zh;
 const create=(tag,text,style)=>{

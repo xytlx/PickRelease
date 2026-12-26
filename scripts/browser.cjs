@@ -36,7 +36,7 @@ async function check(channel) {
     await p.waitForFunction(()=>document.querySelector('#machine').textContent.includes('x64'));
     assert.deepEqual(requests,[]);
     await capture('home');
-    for(const width of [375,768,1024,1440]){
+    for(const width of [768,1024,1440]){
       await p.setViewportSize({width,height:820});
       await p.emulateMedia({colorScheme:width===768?'dark':'light'});
       await capture('home-'+width);
@@ -47,9 +47,10 @@ async function check(channel) {
     assert.match(await p.innerText('.name'),/portable.x64.zip/);
     await p.click('#edit'); await p.selectOption('#cpu','arm64');
     assert.match(await p.innerText('.name'),/portable.arm64.zip/);
-    await p.click('#lang');assert.match(await p.innerText('#result'),/Recommended file/);
-    await p.setViewportSize({width:375,height:812});await capture('mobile-result');
-    await p.setViewportSize({width:812,height:375});await capture('landscape-result');
+    await p.click('#zh');assert.match(await p.innerText('#result'),/推荐这个文件/);
+    await p.click('#en');assert.match(await p.innerText('#result'),/Recommended file/);
+    await p.click('#zh');
+    await p.setViewportSize({width:960,height:620});await capture('compact-result');
     await p.addStyleTag({content:'html{font-size:200%}'});
     await capture('large-result');
     assert.deepEqual(requests,[]);

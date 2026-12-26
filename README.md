@@ -1,57 +1,27 @@
-# 选对版 · PickRelease
+# PickRelease
 
-> [权利与来源](RIGHTS.md) · [下载最新版](https://github.com/xytlx/PickRelease/releases/latest)　
+Choose a GitHub release download for your operating system and processor.
 
+[**Download PickRelease.html**](https://github.com/xytlx/PickRelease/releases/latest/download/PickRelease.html) · [All downloads](https://github.com/xytlx/PickRelease/releases/latest) · [Chinese guide](README.zh-CN.md)
 
-把 GitHub 链接粘贴进来，看哪个文件适合你的电脑。支持中文和英文界面。MIT 开源。
+![The PickRelease workspace using demonstration data](docs/preview.png)
 
-[English](docs/English.md) · [扩展安装说明](docs/扩展安装.md) · [测试与依据](docs/验证.md) · [许可证](LICENSE)
+## Getting started
 
-## 第一次使用
+Save **PickRelease.html** and open it in a recent desktop version of Edge or Chrome. The source ZIP is for developers. The interface starts in English. Switch to Simplified Chinese in the app. If local preference storage is unavailable, the switch works for the current session.
 
-1. 下载单独的 **PickRelease.html**。如在 GitHub 浏览本仓库，请选 [HTML 文件](PickRelease.html) 的下载原文件功能。双击本地文件，用新版 Edge 或 Chrome 打开。
-2. 点首页的 **Notepad++** 试试。你会看到一个具体的文件名、适用设备和使用提示。示例使用预存版本，点击“查最新正式版”可重新联网查询。
-3. 使用自己的项目时，复制软件项目主页的地址，粘贴到输入框，点 **帮我选版本**。如果需要固定旧版，请粘贴具体版本页的地址。
-4. 看一眼地址下方的设备和项目发布者。确认都对，再点 **从 GitHub 下载**。助手不会自动下载或运行软件。
+1. Choose a saved example to explore offline. For a live search, paste a public GitHub repository link or a release URL and choose **Find my download**. The project and version go to GitHub only for a live search.
+2. Check the detected system and processor. Choose **Change** to select a different device. On Windows, try the portable filter to see which archive fits.
+3. Review the filename, version, publisher and installation notes before following a link. A match is based on filenames and cannot verify the software. Nothing installs automatically.
 
-![选对版首页](docs/home.png)
+**Paste a file list** works offline. Paste filenames from one release, one per line. If a reliable match is unavailable, check the original release and its documentation. The optional browser extension can open the assistant from a repository and read public GitHub release pages if a query fails.
 
-### 如果没找到
+## Browser extension
 
-| 看到的情况 | 怎么办 |
-| --- | --- |
-| 暂时限制查询次数或网络连接失败 | 点“打开发布页”。在 GitHub 展开 Assets，复制**同一版本**下的下载文件列表，回来点“粘贴文件列表”并筛选。扩展版还会尝试自动读取公开发布页 |
-| 只有文件名，没有下载按钮 | 点“复制文件名”，回到原页面按 Ctrl + F（Mac 用 ⌘ + F），粘贴，点找到的同名文件。工具不会凭空生成下载链接 |
-| 处理器待确认 | 点“更改”，按说明从系统设置里找处理器类型。也可给另一台设备选文件 |
-| 多个文件都能用 | 可能是同一项目发布的不同程序。请核对发布说明再选择 |
-| 没有安装包 | 项目可能只发布源代码、只提供其他平台的软件，或将安装包放在自己的官网。先看项目主页说明 |
-| 显示预存示例 | 当前没有取得实时数据。核对版本号，可点“查看 GitHub 发布页”或重试 |
+Download [PickRelease-Extension.zip](https://github.com/xytlx/PickRelease/releases/latest/download/PickRelease-Extension.zip) and extract it. In the browser extension settings, enable developer mode, choose **Load unpacked**, and select the folder containing `manifest.json`. Remove the extension from the same settings page. Managed browsers may restrict this option.
 
-### 支持范围
+## Verification and support
 
-可识别 Windows、macOS、Linux 和 Android 的部分常用格式。默认优先考虑安装版。Windows 可选择只看免安装版或压缩包，压缩包也可能包含安装程序。Linux 用户可以选择 AppImage、DEB 或 RPM。iOS、iPadOS 和 ChromeOS 暂不支持。
+The latest release provides the downloadable files and SHA256SUMS.txt. Keep the old version and export important data before upgrading. Check the new copy before retiring the previous one. For bug reports, include a small synthetic example and the app version. Never post private files or credentials.
 
-输入可以是 `作者/项目`、项目主页或 `/releases/tag/版本号`。项目主页查询 GitHub 标为最新的正式版。仅处理 GitHub.com 公开发布文件，不使用账户令牌。一次最多处理 1,000 个文件。
-
-**推荐依据是文件名。** 助手不读取安装包内部信息，无法保证系统版本、依赖或处理器扩展指令满足要求，也不验证文件签名、项目作者身份或软件安全性。请检查原始来源。没有明确处理器标记时可能漏掉实际可用的版本，这是为减少误选所作的取舍。
-
-### 数据怎么处理
-
-- 系统和处理器的匹配在本机完成。查询项目时只向 GitHub 请求公开发布信息。没有自建后端、广告、第三方镜像或分析服务。
-- “粘贴”按钮只在点击后读取剪贴板文字。如果浏览器阻止读取，可以自行按 Ctrl + V 或 ⌘ + V。复制的网页片段只按文字提取下载地址，不渲染其中的页面内容。
-- 只接受项目、版本和文件名能核对的 GitHub 发布链接。浏览器点击下载后可能由 GitHub 跳转到其文件分发服务。工具不会自动执行文件。
-- 常用 GitHub 的人也可以选择[浏览器扩展](docs/扩展安装.md)。普通使用无需安装。
-
-## 参与开发
-
-核心逻辑在 `src/`，界面在 `ui/`，扩展入口在 `extension/worker.js`。请编辑源文件并重新生成单文件版和扩展资源。构建需要 Node.js 20 或更新版本，无运行时依赖。
-
-```sh
-node scripts/build.mjs
-node --test
-node scripts/build.mjs --check
-```
-
-可选运行 `node scripts/browser.cjs`，需要本地可用的 Playwright、Chrome 和 Edge。此项使用临时浏览器配置以及模拟接口。更新同版本示例清单可执行 `node scripts/refresh.mjs`，仅此维护脚本需要连接公开发布页。发布打包使用 `python scripts/package.py NEW_DIRECTORY`，需要 Git、Python 3.9+ 和干净的本地提交。
-
-欢迎提交无法识别的公开文件名、预期设备和实际选择结果。请勿提交账户令牌、私人项目链接或安装程序。修改规则时，请同时补充一个应该命中和一个不应该命中的测试。
+[Build and test](docs/verification.md) · [Release notes](CHANGELOG.md) · [Rights and credits](RIGHTS.md) · [MIT license](LICENSE)

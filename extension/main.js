@@ -337,7 +337,20 @@ function detectDevice(platform, ua, hints={}) {
 // EXAMPLES is embedded at build time. No fetch is needed to try a saved release.
 const $=id=>document.getElementById(id);
 const extension=location.protocol==='chrome-extension:';
-let en=false, current=null, running=null, auto=true, detection=0, manualDevice={os:'',arch:''};
+const lxKey='PickRelease.language';
+function firstLanguage() {
+  try { return localStorage.getItem(lxKey)==='zh-CN'?'zh-CN':'en' } catch { return 'en' }
+}
+function rememberLanguage(code) {
+  try { localStorage.setItem(lxKey,code) } catch { /* Storage is optional, including for local files. */ }
+}
+function updateSwitch(english) {
+  document.documentElement.lang=english?'en':'zh-CN';
+  document.getElementById('en').setAttribute('aria-pressed',String(english));
+  document.getElementById('zh').setAttribute('aria-pressed',String(!english));
+  document.querySelector('.lx-languages').setAttribute('aria-label',english?'Language':'语言');
+}
+let en=firstLanguage()==='en', current=null, running=null, auto=true, detection=0, manualDevice={os:'',arch:''};
 let captured=null, problem='', problemProject=null;
 const T=(zh,english)=>en?english:zh;
 const create=(tag,text,style)=>{
@@ -635,12 +648,9 @@ function translate() {
   for(const el of document.querySelectorAll('[data-en]')){
     if(!el.dataset.zh) el.dataset.zh=el.textContent;
     el.textContent=en?el.dataset.en:el.dataset.zh;
-    if(el.tagName==='H1' && !en) el.replaceChildren('这么多文件，',create('span','该下哪个？'));
   }
-  document.documentElement.lang=en?'en':'zh-CN';
-  document.title=T('选对版 · GitHub 下载助手','PickRelease · GitHub download assistant');
-  $('lang').textContent=en?'中文':'English';
-  $('lang').lang=en?'zh-CN':'en';
+  updateSwitch(en);
+  document.title=T('PickRelease · GitHub 下载助手','PickRelease · GitHub download assistant');
   $('repo').placeholder=T('例如 https://github.com/localsend/localsend','https://github.com/localsend/localsend');
   $('list').placeholder=T('每行一个文件名，或直接粘贴复制的列表','One filename per line, or paste a copied list');
   refreshDevice();
@@ -667,7 +677,13 @@ $('os').onchange=()=>{
 };
 $('cpu').onchange=()=>{detection++;auto=false;manualDevice.arch=$('cpu').value;refreshDevice();};
 $('distro').onchange=$('portable').onchange=()=>{if(current) renderResult(false);};
-$('lang').onclick=()=>{en=!en;translate();};
+for (const language of ['en','zh']) {
+  $(language).onclick=()=>{
+    en=language==='en';
+    rememberLanguage(en?'en':'zh-CN');
+    translate();
+  };
+}
 $('help').onclick=()=>{$('guide').open=true;$('guide').querySelector('summary').focus();$('guide').scrollIntoView({block:'center'});};
 $('useList').onclick=()=>{stop();openList($('manual').hidden);};
 $('cancelList').onclick=()=>openList(false);
