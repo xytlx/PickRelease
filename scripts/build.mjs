@@ -1,3 +1,4 @@
+import addFinder from '../workspace.cjs';
 import {readFile,writeFile} from 'node:fs/promises';
 const base=new URL('../',import.meta.url);
 const read=async path=>(await readFile(new URL(path,base),'utf8')).replaceAll('\r\n','\n');
@@ -17,7 +18,7 @@ const standalone=html.replace('/*STYLE*/',()=>css).replace('/*CODE*/',()=>script
 const extension=html.replace(/^<meta http-equiv="Content-Security-Policy".*\n/m,'')
   .replace('<style>/*STYLE*/</style>','<link rel="stylesheet" href="style.css">')
   .replace('<script>/*CODE*/</script>','<script src="main.js"></script>');
-for(const [name,value] of [['PickRelease.html',standalone],['extension/index.html',extension],['extension/main.js',script],
+for(const [name,value] of [['PickRelease.html',addFinder(standalone)],['extension/index.html',extension],['extension/main.js',script],
   ['extension/style.css',css],['extension/LICENSE',await read('LICENSE')]]){
   if(process.argv.includes('--check')){
     if(value!==await read(name)) throw Error('Rebuild '+name);

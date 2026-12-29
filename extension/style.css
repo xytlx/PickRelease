@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
-:root{--bg:#f5f7fd;--paper:#fff;--text:#17223e;--mid:#53617b;--line:#dde3f0;--edge:#a3afc5;--brand:#354ae4;--btn:#354ae4;--btnText:#fff;--soft:#eef1ff;--warm:#fff6e2;--brown:#834800;--ok:#046759;--mint:#e4f8f0;--focus:#bd6514;--shadow:0 10px 32px #23396d0c}
+:root{--bg:#f5f7fd;--paper:#fff;--text:#17223e;--mid:#53617b;--line:#dde3f0;--edge:#a3afc5;--brand:#354ae4;--btn:#354ae4;--btnText:#fff;--soft:#eef1ff;--warm:#e4fbfd;--brown:#124ec4;--ok:#046759;--mint:#e4f8f0;--focus:#3d77ea;--shadow:0 10px 32px #23396d0c}
 @media(prefers-color-scheme:dark){
-:root{--bg:#10172b;--paper:#19233e;--text:#f1f4ff;--mid:#bbc6df;--line:#354261;--edge:#8796b5;--brand:#a9b8ff;--btn:#9bacff;--btnText:#101933;--soft:#263665;--warm:#412f18;--brown:#ffd891;--ok:#9af3d4;--mint:#163e39;--focus:#ffd17d;--shadow:none}}
+:root{--bg:#10172b;--paper:#19233e;--text:#f1f4ff;--mid:#bbc6df;--line:#354261;--edge:#8796b5;--brand:#a9b8ff;--btn:#9bacff;--btnText:#101933;--soft:#263665;--warm:#203255;--brown:#cfdefb;--ok:#9af3d4;--mint:#163e39;--focus:#c8d9fa;--shadow:none}}
 body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 [hidden],.symbols{display:none!important}
 .sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}

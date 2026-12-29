@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PickRelease",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Compare public GitHub release files for your device. Paste a list or open the assistant from a repository.",
   "host_permissions": [
     "https://github.com/*",

@@ -7,9 +7,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com; img-src data:; base-uri 'none'; form-action 'none'">
 <title>PickRelease · GitHub download assistant</title>
 <style>*{box-sizing:border-box}
-:root{--bg:#f5f7fd;--paper:#fff;--text:#17223e;--mid:#53617b;--line:#dde3f0;--edge:#a3afc5;--brand:#354ae4;--btn:#354ae4;--btnText:#fff;--soft:#eef1ff;--warm:#fff6e2;--brown:#834800;--ok:#046759;--mint:#e4f8f0;--focus:#bd6514;--shadow:0 10px 32px #23396d0c}
+:root{--bg:#f5f7fd;--paper:#fff;--text:#17223e;--mid:#53617b;--line:#dde3f0;--edge:#a3afc5;--brand:#354ae4;--btn:#354ae4;--btnText:#fff;--soft:#eef1ff;--warm:#e4fbfd;--brown:#124ec4;--ok:#046759;--mint:#e4f8f0;--focus:#3d77ea;--shadow:0 10px 32px #23396d0c}
 @media(prefers-color-scheme:dark){
-:root{--bg:#10172b;--paper:#19233e;--text:#f1f4ff;--mid:#bbc6df;--line:#354261;--edge:#8796b5;--brand:#a9b8ff;--btn:#9bacff;--btnText:#101933;--soft:#263665;--warm:#412f18;--brown:#ffd891;--ok:#9af3d4;--mint:#163e39;--focus:#ffd17d;--shadow:none}}
+:root{--bg:#10172b;--paper:#19233e;--text:#f1f4ff;--mid:#bbc6df;--line:#354261;--edge:#8796b5;--brand:#a9b8ff;--btn:#9bacff;--btnText:#101933;--soft:#263665;--warm:#203255;--brown:#cfdefb;--ok:#9af3d4;--mint:#163e39;--focus:#c8d9fa;--shadow:none}}
 body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 [hidden],.symbols{display:none!important}
 .sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -188,7 +188,7 @@ main.wrap{margin-top:26px}
   <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 10 7-3v10l-7-3"/></symbol>
 </svg>
 <header><div class="wrap top">
-  <div class="brand"><svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#354ae4"/><path d="M10 20l9 9 14-17M19 9v18" stroke="white" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 34h20" stroke="#ffda70" stroke-width="3.4" stroke-linecap="round"/></svg>PickRelease</div>
+  <div class="brand"><svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#354ae4"/><path d="M10 20l9 9 14-17M19 9v18" stroke="white" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 34h20" stroke="#91ecf5" stroke-width="3.4" stroke-linecap="round"/></svg>PickRelease</div>
   <div class="row"><div class="lx-languages" role="group" aria-label="Language" ><button type="button" id="en" lang="en" aria-pressed="true">English</button><button type="button" id="zh" lang="zh-CN" aria-pressed="false">简体中文</button></div><button id="help" class="light" data-en="How to use">使用帮助</button></div>
 </div></header>
 <main class="wrap">
@@ -218,9 +218,9 @@ main.wrap{margin-top:26px}
     <path d="M169 4h34v39h24l-41 41-41-41h24Z" transform="translate(4 7)" fill="#293d9d"/>
     <path d="M169 4h34v39h24l-41 41-41-41h24Z" fill="url(#jet)" stroke="#f4fdff" stroke-width="2" stroke-linejoin="round"/>
     <circle cx="261" cy="123" r="26" fill="#172768" opacity=".5"/>
-    <circle cx="262" cy="118" r="26" fill="#ffe282" stroke="#fff4bd" stroke-width="2"/>
+    <circle cx="262" cy="118" r="26" fill="#a7f0f7" stroke="#daf9fc" stroke-width="2"/>
     <path d="m250 118 8 8 16-17" fill="none" stroke="#312978" stroke-width="5" stroke-linecap="round"/>
-    <path d="M84 26v17m-8.5-8.5h17m222 89v12m-6-6h12" stroke="#fff5ca" stroke-width="3" stroke-linecap="round"/>
+    <path d="M84 26v17m-8.5-8.5h17m222 89v12m-6-6h12" stroke="#def9fc" stroke-width="3" stroke-linecap="round"/>
   </svg>
 </section>
 <section class="box" id="entry">
@@ -282,7 +282,7 @@ main.wrap{margin-top:26px}
   </details>
 </section>
 </main>
-<footer class="wrap apart"><span>PickRelease &nbsp; 0.2.0 &nbsp; · &nbsp; MIT</span><span data-en="Independent open-source tool · Not affiliated with GitHub">独立开源工具 · 非 GitHub 官方产品</span></footer>
+<footer class="wrap apart"><span>PickRelease &nbsp; 0.2.1 &nbsp; · &nbsp; MIT</span><span data-en="Independent open-source tool · Not affiliated with GitHub">独立开源工具 · 非 GitHub 官方产品</span></footer>
 <script>'use strict';
 /*
 MIT License
@@ -1006,5 +1006,109 @@ detect().then(()=>{
   } catch {message('project');}
 });
 </script>
+<style>
+:where(a,button,input,select,textarea,summary,[tabindex],[contenteditable]):focus-visible{
+ outline:3px solid #2256ca!important;outline-offset:2px!important;box-shadow:0 0 0 3px #fff,0 0 0 6px #fff!important
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::after,*::before{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+dialog[data-lx-find][open]{display:block!important;position:fixed!important;inset:0!important;margin:auto!important;width:min(440px,90vw)!important;height:fit-content!important;max-height:88vh!important;box-sizing:border-box!important;padding:22px!important;border:1px solid #aac4ee!important;border-radius:18px!important;background:#fff!important;color:#142849!important;box-shadow:0 18px 68px #09163240!important;text-align:left!important;font:16px/1.5 system-ui,sans-serif!important;overflow:auto!important}
+dialog[data-lx-find]::backdrop{background:#07172b80!important}
+dialog[data-lx-find] strong{font-size:19px;color:#142849!important}
+dialog[data-lx-find] :is(input,button,small,div){position:static!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;letter-spacing:normal!important;text-transform:none!important;font:15px/1.4 system-ui,sans-serif!important;text-align:left!important;color:#142849!important}
+dialog[data-lx-find] input,dialog[data-lx-find] button{height:auto!important;background:#f1f6fd!important;margin:0!important;padding:8px 12px!important;min-height:36px!important;border-radius:8px!important;border:1px solid transparent!important;white-space:normal!important;overflow-wrap:anywhere!important;cursor:pointer!important}
+dialog[data-lx-find]>button{float:right!important;width:auto!important}
+dialog[data-lx-find] input{display:block!important;width:100%!important;margin:18px 0 10px!important;border-color:#6982ad!important;background:#fff!important;cursor:text!important}
+dialog[data-lx-find] input::placeholder{color:#4a6386!important}
+dialog[data-lx-find] div{display:block!important;max-height:38vh!important;margin:6px -6px!important;padding:6px!important;overflow:auto!important}
+dialog[data-lx-find] button[data-target]{display:block!important;width:100%!important;margin-bottom:6px!important}
+dialog[data-lx-find] button:is(:hover,:focus-visible){background:#173f8a!important;color:#fff!important}
+dialog[data-lx-find] small{display:block!important;font-size:13px!important;color:#455b7c!important}
+@media(forced-colors:active){:focus-visible{outline-color:Highlight!important}}
+</style><script>(function installControlFinder(){
+  const keys = 'button,a[href],input:not([type=hidden]),select,textarea,summary,[contenteditable=true],[tabindex],[role=button]';
+  let dlg;
+  function open(){
+    if(dlg || document.querySelector('dialog[open],[aria-modal="true"]:not([hidden])'))return;
+    const zh = document.documentElement.lang.toLowerCase().startsWith('zh');
+    const previous = document.activeElement;
+    const items=[];
+    for(const el of document.querySelectorAll(keys)){
+      if(el.tabIndex<0 || el.matches(':disabled,[aria-disabled=true]') || el.closest('[hidden],[inert],[aria-hidden=true]') || !el.getClientRects().length || getComputedStyle(el).visibility!=='visible')continue;
+      const label = el.getAttribute('aria-label') || el.labels?.[0]?.textContent || el.title ||
+        el.getAttribute('placeholder') || (el.matches('button,a,summary,[role=button]') ? el.textContent : '') || el.name || el.id;
+      if(!label)continue;
+      const text=label.trim().replace(/\s+/g,' ').slice(0,112);
+      if(text)items.push({el,text});
+    }
+    dlg=document.createElement('dialog');
+    dlg.setAttribute('data-lx-find','');
+    const heading=zh?'查找操作':'Find a control';
+    dlg.setAttribute('aria-label',heading);
+    function child(type,text,parent=dlg){
+      const e=document.createElement(type);
+      if(text)e.textContent=text;
+      parent.append(e);return e;
+    }
+    child('strong',heading);
+    const close=child('button',zh?'关闭':'Close');
+    close.type='button';
+    close.addEventListener('click',dismiss);
+    const input=child('input');
+    input.setAttribute('aria-label',heading);
+    input.autocomplete='off'; input.spellcheck=false;
+    input.placeholder=zh?'输入按钮或输入框名称':'Search buttons and fields';
+    const info=child('small');
+    info.setAttribute('role','status');
+    const list=child('div');
+    const hint=child('small',zh?'回车只移动焦点，Esc 返回。':'Enter moves focus only. Esc returns.');
+    const box=dlg;
+    for(const type of ['click','input','change','keyup'])box.addEventListener(type,e=>e.stopPropagation());
+    function dismiss(){
+      if(!box.open)return;
+      box.close();box.remove();dlg=null;
+      if(previous?.isConnected)previous.focus({preventScroll:true});
+    }
+    function go(el){
+      if(!el?.isConnected)return;
+      dismiss();
+      el.focus({preventScroll:true});
+      el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+    }
+    function render(){
+      list.replaceChildren();
+      const terms=input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const matches=items.filter(row=>terms.every(t=>row.text.toLowerCase().includes(t)));
+      info.textContent=matches.length?(zh?matches.length+' 个匹配项':matches.length+' matches'):(zh?'没有匹配项，试试更短的词。':'No match. Try a shorter term.');
+      for(const row of matches){
+        const b=child('button',row.text,list);
+        b.type='button';b.setAttribute('data-target','');
+        b.addEventListener('click',()=>go(row.el));
+      }
+    }
+    input.addEventListener('input',render);
+    box.addEventListener('keydown',event=>{
+      if(event.isComposing)return;
+      event.stopPropagation();
+      if(event.key==='Escape'){event.preventDefault();dismiss();return;}
+      if(event.key==='Enter'&&event.target===input){event.preventDefault();list.firstElementChild?.click();return;}
+      if(event.key==='ArrowDown'||event.key==='ArrowUp'){
+        event.preventDefault();
+        const down=event.key==='ArrowDown';
+        const next=event.target===input?(down?list.firstElementChild:list.lastElementChild):(down?event.target.nextElementSibling:event.target.previousElementSibling);
+        (next?.matches('button[data-target]')?next:input).focus();
+      }
+    },true);
+    box.addEventListener('cancel',event=>{event.preventDefault();dismiss();});
+    box.addEventListener('close',()=>{if(dlg===box){box.remove();dlg=null;}},{once:true});
+    document.body.append(box);render();box.showModal();input.focus();
+  }
+  window.addEventListener('keydown',e=>{
+    if(e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.repeat && !e.isComposing && (e.code==='Slash'||e.key==='/')){
+      e.preventDefault();e.stopImmediatePropagation();open();
+    }
+  },true);
+})();</script>
 </body>
 </html>
